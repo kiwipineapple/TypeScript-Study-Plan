@@ -1,4 +1,3 @@
-
 function getRestultMessage(isPassed: boolean): string {
     if (isPassed) {
         return "Test passed"
