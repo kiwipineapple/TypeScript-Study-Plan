@@ -66,5 +66,5 @@ Use one familiar application throughout the plan. Rebuild a few of your existing
 - [x] **Day 1:** Learn functions and typed parameters; write a function that prints a test name.
 - [x] **Day 2:** Learn return values; write a function that returns a passed/failed message.
 - [x] **Day 3:** Learn arrays, indexes, and `.length`; create and access a list of test names.
-- [ ] **Day 4:** Learn objects and property access; create an object containing test data.
+- [x] **Day 4:** Learn objects and property access; create an object containing test data.
 - [ ] **Day 5:** Combine functions, arrays, and objects to generate test-result messages.
